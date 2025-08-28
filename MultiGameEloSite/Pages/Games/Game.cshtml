@@ -1,0 +1,28 @@
+@page "{game}"
+@model MultiGameEloSite.Pages.Games.GameModel
+@{
+    ViewData["Title"] = $"{Model.Game}";
+}
+
+<h1>@Model.Game Leaderboard</h1>
+
+@if (Model.Players.Count == 0)
+{
+    <p class="muted">No data yet or API unavailable.</p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>#</th><th>Player</th><th>Elo</th></tr></thead>
+        <tbody>
+        @for (int i = 0; i < Model.Players.Count; i++)
+        {
+            <tr>
+                <td>@(i+1)</td>
+                <td>@Model.Players[i].PlayerName</td>
+                <td>@Math.Round((double)Model.Players[i].Elo, 2)</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

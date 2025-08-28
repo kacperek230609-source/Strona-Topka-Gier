@@ -1,0 +1,35 @@
+@page
+@model MultiGameEloSite.Pages.OverallModel
+@{
+    ViewData["Title"] = "Minecraft";
+}
+
+<h1>Minecraft Leaderboard</h1>
+<p>Leaderboard of the best minecraft players overall (configurable).</p>
+
+@if (Model.Rankings.Count == 0)
+{
+    <p class="muted">No data yet.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr><th>Rank</th><th>Player</th><th>Total Elo</th></tr>
+        </thead>
+        <tbody>
+        @{
+            var rank = 1;
+            foreach (var row in Model.Rankings)
+            {
+                <tr>
+                    <td>@rank</td>
+                    <td>@row.Player</td>
+                    <td>@Math.Round(row.TotalElo, 0)</td>
+                </tr>;
+                rank++;
+            }
+        }
+        </tbody>
+    </table>
+}

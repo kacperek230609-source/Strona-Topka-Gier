@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "G8AmETURJ8sDe3sGqsUvXGkCAHjzWvNoLgKAi+R3/Vc=",
+  "Source": "MultiGameEloSite",
+  "BasePath": "_content/MultiGameEloSite",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MultiGameEloSite\\wwwroot",
+      "Source": "MultiGameEloSite",
+      "ContentRoot": "C:\\Users\\aneta\\Downloads\\MultiGameEloSite\\wwwroot\\",
+      "BasePath": "_content/MultiGameEloSite",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\aneta\\Downloads\\MultiGameEloSite\\wwwroot\\css\\site.css",
+      "SourceId": "MultiGameEloSite",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\aneta\\Downloads\\MultiGameEloSite\\wwwroot\\",
+      "BasePath": "_content/MultiGameEloSite",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    }
+  ]
+}

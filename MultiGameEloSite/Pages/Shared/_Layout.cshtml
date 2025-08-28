@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MultiGame Elo</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="brand" href="/">MultiGame Elo</a>
+            <nav class="nav">
+                <a asp-page="/Index">Home</a>
+                <a asp-page="/Games/Game" asp-route-game="Minecraft">Minecraft</a>
+                <a asp-page="/Games/Game" asp-route-game="CS2">CS2</a>
+                <a asp-page="/Games/Game" asp-route-game="Fortnite">Fortnite</a>
+                <a asp-page="/Games/Game" asp-route-game="Valorant">Valorant</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        @RenderBody()
+    </main>
+    <footer class="footer container">
+        <p>&copy; 2025 MultiGame Elo</p>
+    </footer>
+</body>
+</html>
